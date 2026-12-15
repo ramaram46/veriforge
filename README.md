@@ -5,7 +5,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Z3 SMT Solver](https://img.shields.io/badge/solver-Microsoft%20Z3-22c55e)](https://github.com/Z3Prover/z3)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/veriforge-ci.yml)
+[![VeriForge Formal Verification CI](https://github.com/ramaram46/veriforge/actions/workflows/veriforge-ci.yml/badge.svg?branch=main)](https://github.com/ramaram46/veriforge/actions/workflows/veriforge-ci.yml)
 
 > Unit tests only check 3–5 hand-picked inputs. **VeriForge** compiles Python AST + `@contract` specs into path-sensitive Z3 SMT constraints, uncovers **exact mathematical counterexamples** across all infinitely many inputs, and runs a closed-loop **Verify → Counterexample → Auto-Repair** cycle until Z3 issues a **SHA-256 Proof Certificate (`UNSAT`)**.
 
